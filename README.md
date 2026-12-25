@@ -1,6 +1,6 @@
 # Oi, eu sou o Ricardo 👋
 
-Estudante de Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul Virtual, em Curitiba (PR). Crio sites e jogos.
+Desenvolvedor web e estudante de Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul Virtual, em Curitiba (PR). Atuo na área criando sites para pequenos negócios no Richards e desenvolvo jogos.
 
 ## Projetos em destaque
 
