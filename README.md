@@ -1,6 +1,6 @@
 # Oi, eu sou o Ricardo 👋
 
-Desenvolvedor web e estudante de Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul Virtual, em Curitiba (PR). Atuo na área criando sites para pequenos negócios no Richards e desenvolvo jogos.
+Desenvolvedor web e estudante de Análise e Desenvolvimento de Sistemas na Cruzeiro do Sul Virtual, em Curitiba (PR). Atuo na área criando sites para pequenos negócios no Richards.
 
 ## Projetos em destaque
 
@@ -16,12 +16,18 @@ Estúdio de criação de sites para pequenos negócios, que toco com dois sócio
 
 Jogo de mundo aberto que se passa no Tatuquara e na Vitória Régia, em Curitiba. Os personagens são em 2D, o mundo é em 3D, e dá para jogar junto na mesma rede.
 
-**Unreal Engine 5 · C++ · Python** | Projeto em equipe, com código privado por enquanto
+**Unreal Engine 5 · C++ · Python** | Projeto em equipe, com código privado. Entrei em dezembro de 2026 e estou começando a contribuir
 
 ## Outros projetos
 
 - [Barbearia Celos](https://github.com/Faltzin/barbearia-celos-mvp): agendamento online e controle de caixa, com Python e Flask
-- [Primeiro portfólio](https://github.com/Faltzin/projeto-ads-faculdade): minha primeira página com HTML, CSS e JavaScript
+- [Portfólio](https://github.com/Faltzin/projeto-ads-faculdade): a versão atual e a minha primeira página, de 2025, lado a lado
+
+## Em andamento
+
+- **Barbearia Celos:** testes automáticos e, depois, banco de dados
+- **Richards:** melhorias no site e nas demonstrações
+- **Entre Nós:** conhecendo o código para fazer as primeiras contribuições
 
 ## Tecnologias
 
@@ -30,8 +36,6 @@ Jogo de mundo aberto que se passa no Tatuquara e na Vitória Régia, em Curitiba
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Contato
